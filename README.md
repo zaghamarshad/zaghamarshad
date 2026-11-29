@@ -138,6 +138,7 @@ I build iOS apps, then I break them, and fix them. Mobile is where I live: most 
 - Comparing two hosts in the same search: hits are counted per host, first and last times are checked, and each host is noted separately, so activity on one host is not mistaken for activity on the other
 - Reading the raw event behind a hit: the raw event is opened and checked against the table, so a field extraction problem is caught before hits are counted
 - Checking an empty search result before calling it clean: a broad search confirms the source is still sending events, the time range and field names are checked, and a known test event proves the search can see anything at all
+- Checking a hit against a second source: a hit is confirmed in a second log source for the same host and window before it is trusted, and unconfirmed hits are marked as unconfirmed instead of reported as fact
 
 ---
 
