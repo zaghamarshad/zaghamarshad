@@ -139,6 +139,8 @@ I build iOS apps, then I break them, and fix them. Mobile is where I live: most 
 - Reading the raw event behind a hit: the raw event is opened and checked against the table, so a field extraction problem is caught before hits are counted
 - Checking an empty search result before calling it clean: a broad search confirms the source is still sending events, the time range and field names are checked, and a known test event proves the search can see anything at all
 - Checking a hit against a second source: a hit is confirmed in a second log source for the same host and window before it is trusted, and unconfirmed hits are marked as unconfirmed instead of reported as fact
+- Keeping the test event list current: the host, time, and expected result of each known test event are kept in one place, and the list is rerun after a query or log source changes, so a test event that stops firing points to the lab and not the network
+
 
 ---
 
