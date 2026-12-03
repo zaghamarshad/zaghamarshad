@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EFF&center=true&vCenter=true&width=600&lines=iOS+development+since+2014;Mobile+Security+Engineer;OWASP+Mobile+Top+10+assessments)](https://git.io/typing-svg)
 
-📍 Whitby, Ontario, Canada
+📍 Oshawa, Ontario, Canada
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaghamarshad)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaghamarshad@gmail.com)
@@ -21,7 +21,7 @@
 
 - **iOS development since 2014.** Six years of building and shipping iOS apps in Swift and Objective-C, App Store releases, production support and crash investigation, before I moved into security.
 - **Mobile Security Engineer, Xero Technology (2020 to 2022).** Secure authentication design, data encryption, secure API communication, and OWASP Mobile Top 10 assessments on production apps.
-- **Canada chapter, 2023 to present.** Based in Whitby, Ontario. Freelance iOS and mobile security consulting, 5 apps shipped for US clients, and my own catalog of 12 apps live on the App Store.
+- **Canada chapter, 2023 to present.** Based in Oshawa, Ontario. Freelance iOS and mobile security consulting, and my own catalog of 12 apps live on the App Store.
 - Postgraduate Certificate in **Cybersecurity**, Durham College (2024).
 - **Career target: Application Security first.** At the same time, I am open to SOC Analyst roles. My SC-200, BTL1, and Splunk certifications back the security operations side of my profile.
 
@@ -33,7 +33,7 @@ I build iOS apps, then I break them, and fix them. Mobile is where I live: most 
 
 | Years | Chapter |
 |---|---|
-| 2023 to present | **Canada.** Freelance iOS and mobile security consulting from Whitby, Ontario, plus my own App Store catalog. **Postgraduate Certificate in Cybersecurity**, Durham College (2024) |
+| 2023 to present | **Canada.** Freelance iOS and mobile security consulting from Oshawa, Ontario, plus my own App Store catalog. **Postgraduate Certificate in Cybersecurity**, Durham College (2024) |
 | 2020 to 2022 | **Mobile Security Engineer, Xero Technology**, Faisalabad, Pakistan. Mobile application security on production apps |
 | 2014 to 2020 | **iOS development.** Building and shipping iOS apps since 2014, including as iOS Engineer at Xero Technology |
 
@@ -48,7 +48,6 @@ I build iOS apps, then I break them, and fix them. Mobile is where I live: most 
 - **What Upwork clients endorsed me for:** Committed to Quality (21 endorsements), Reliable (14), Collaborative (12), Clear Communicator (9).
 - **What clients wrote:** on an app development project, "a great experienced app developer and plan to rehire for future projects." On an iOS app update, "Worked the project until completion and offered support even after the contract was completed. A+ developer."
 - **Long-term client work:** a stock portfolio app serving 3,000+ customers over a 2-year engagement, including beta security reviews, App Store compliance, and post-release crash and anomaly monitoring.
-- **5 iOS apps shipped for US clients** as a freelance consultant since 2023.
 - **Five freelance clients have recommended me on [LinkedIn](https://www.linkedin.com/in/zaghamarshad)**, and those recommendations are public on my profile as proof of long-term client relationships, not one-off gigs.
 
 ---
