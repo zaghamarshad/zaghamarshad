@@ -140,6 +140,7 @@ I build iOS apps, then I break them, and fix them. Mobile is where I live: most 
 - Checking a hit against a second source: a hit is confirmed in a second log source for the same host and window before it is trusted, and unconfirmed hits are marked as unconfirmed instead of reported as fact
 - Keeping the test event list current: the host, time, and expected result of each known test event are kept in one place, and the list is rerun after a query or log source changes, so a test event that stops firing points to the lab and not the network
 - Rerunning a lab before calling it done: a detection is run a second time on a different day and both run dates are noted, so a one-off result is not written up as a finished finding
+- When a test event cannot be run: a lab is not marked checked when its test event never fired, and the missing test event is noted with the reason, so a quiet search is not mistaken for a verified detection
 
 
 ---
