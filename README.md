@@ -142,6 +142,9 @@ I build iOS apps, then I break them, and fix them. Mobile is where I live: most 
 - Rerunning a lab before calling it done: a detection is run a second time on a different day and both run dates are noted, so a one-off result is not written up as a finished finding
 - When a test event cannot be run: a lab is not marked checked when its test event never fired, and the missing test event is noted with the reason, so a quiet search is not mistaken for a verified detection
 - Keeping the raw event with the lab write-up: the raw event text behind a hit is kept with the lab notes, so a later reader can check the hit without rerunning the search
+- Noting how long a detection took to fire: the time an event happened on the host and the time the search first found it are both recorded, so a slow index is not read as a detection that missed
+
+- Keeping the raw event with the lab write-up: the raw event text behind a hit is kept with the lab notes, so a later reader can check the hit without rerunning the search
 
 
 ---
