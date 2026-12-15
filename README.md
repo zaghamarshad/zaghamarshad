@@ -144,8 +144,6 @@ I build iOS apps, then I break them, and fix them. Mobile is where I live: most 
 - Keeping the raw event with the lab write-up: the raw event text behind a hit is kept with the lab notes, so a later reader can check the hit without rerunning the search
 - Noting how long a detection took to fire: the time an event happened on the host and the time the search first found it are both recorded, so a slow index is not read as a detection that missed
 
-- Keeping the raw event with the lab write-up: the raw event text behind a hit is kept with the lab notes, so a later reader can check the hit without rerunning the search
-
 
 ---
 
