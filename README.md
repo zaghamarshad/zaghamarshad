@@ -44,6 +44,7 @@ More contributions in progress across detection-content and AppSec projects.
 - Python automation for IOC enrichment and analyst triage
 - Agentic SOC and SOAR playbook design in a home lab, with approve/deny gates and hash-chained audit logs
 - Mobile application security: OWASP MASVS, secure storage, certificate pinning, secure authentication
+- Checking the account behind a detection hit, so a service account on its usual host is not read the same as one on a workstation it never touches
 
 ## Certifications
 
