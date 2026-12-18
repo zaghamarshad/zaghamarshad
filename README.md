@@ -33,9 +33,7 @@ My current focus is detection engineering: writing and validating Sigma rules, S
 
 ## Open-source contributions
 
-- [SigmaHQ/sigma #6786](https://github.com/SigmaHQ/sigma/pull/6786): password-spraying correlation rule, failed logons against multiple accounts from a single source. Validated with sigma check (0 errors) and Splunk conversion. Under maintainer review.
-
-More contributions in progress across detection-content and AppSec projects.
+Detection-content contributions in progress across Splunk, Sigma, and OWASP projects. Merged contributions will be listed here as they land.
 
 ## What I work on
 
