@@ -27,7 +27,7 @@ My current focus is detection engineering: writing and validating Sigma rules, S
 |---|---|
 | [soc-labs](https://github.com/zaghamarshad/soc-labs) | SOC investigations and detection labs: Splunk SPL, Sigma rules, agentic SOC/SOAR simulation with approval gates and audit logging, 20/20 tests |
 | [ioc-enrichment](https://github.com/zaghamarshad/ioc-enrichment) | Python IOC enrichment pipeline: VirusTotal and AbuseIPDB lookups, risk scoring, structured triage reports |
-| [masvs-checklist](https://github.com/zaghamarshad/masvs-checklist) | Practical OWASP MASVS v2 checklist for iOS apps, 24 checks across all 7 categories |
+| [masvs-checklist](https://github.com/zaghamarshad/masvs-checklist) | Practical OWASP MASVS v2 checklist for iOS apps, 55 checks across all 7 categories |
 | [ios-keychain-done-right](https://github.com/zaghamarshad/ios-keychain-done-right) | Keychain storage patterns: the mistakes seen in real apps, and the fixes |
 | [ios-cert-pinning-demo](https://github.com/zaghamarshad/ios-cert-pinning-demo) | Certificate pinning done right, with the vulnerable version alongside |
 
