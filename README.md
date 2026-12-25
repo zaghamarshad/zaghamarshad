@@ -27,7 +27,7 @@ My current focus is detection engineering: writing and validating Sigma rules, S
 |---|---|
 | [soc-labs](https://github.com/zaghamarshad/soc-labs) | SOC investigations and detection labs: Splunk SPL, Sigma rules, agentic SOC/SOAR simulation with approval gates and audit logging, 20/20 tests |
 | [ioc-enrichment](https://github.com/zaghamarshad/ioc-enrichment) | Python IOC enrichment pipeline: VirusTotal and AbuseIPDB lookups, risk scoring, structured triage reports |
-| [masvs-checklist](https://github.com/zaghamarshad/masvs-checklist) | Practical OWASP MASVS v2 checklist for iOS apps, 55 checks across all 7 categories |
+| [masvs-checklist](https://github.com/zaghamarshad/masvs-checklist) | Practical OWASP MASVS v2 checklist for iOS apps, 56 checks across all 7 categories |
 | [ios-keychain-done-right](https://github.com/zaghamarshad/ios-keychain-done-right) | Keychain storage patterns: the mistakes seen in real apps, and the fixes |
 | [ios-cert-pinning-demo](https://github.com/zaghamarshad/ios-cert-pinning-demo) | Certificate pinning done right, with the vulnerable version alongside |
 
@@ -43,6 +43,7 @@ Detection-content contributions in progress across Splunk, Sigma, and OWASP proj
 - Agentic SOC and SOAR playbook design in a home lab, with approve/deny gates and hash-chained audit logs
 - Mobile application security: OWASP MASVS, secure storage, certificate pinning, secure authentication
 - Checking the account behind a detection hit, so a service account on its usual host is not read the same as one on a workstation it never touches
+- Checking the destination behind a network hit, so traffic to a service the host uses every day is not read the same as traffic to a host it has never talked to
 
 ## Certifications
 
