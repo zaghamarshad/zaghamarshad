@@ -44,6 +44,7 @@ Detection-content contributions in progress across Splunk, Sigma, and OWASP proj
 - Mobile application security: OWASP MASVS, secure storage, certificate pinning, secure authentication
 - Checking the account behind a detection hit, so a service account on its usual host is not read the same as one on a workstation it never touches
 - Checking the destination behind a network hit, so traffic to a service the host uses every day is not read the same as traffic to a host it has never talked to
+- Checking the file behind a hit, so the path, hash, signer, and writing process are recorded and the same file can be matched on another host
 
 ## Certifications
 
