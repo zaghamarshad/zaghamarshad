@@ -33,7 +33,7 @@ My current focus is detection engineering: writing and validating Sigma rules, S
 
 ## Open-source contributions
 
-Detection-content contributions in progress across Splunk, Sigma, and OWASP projects. Merged contributions will be listed here as they land.
+Detection-content contribution in progress: an Elastic rule split for Entra ID MFA events (issue #7411, awaiting maintainer confirmation). Merged external contributions will be listed here as they land.
 
 ## What I work on
 
