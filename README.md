@@ -45,8 +45,8 @@ Detection-content contribution in progress: an Elastic rule split for Entra ID M
 - Checking the account behind a detection hit, so a service account on its usual host is not read the same as one on a workstation it never touches
 - Checking the destination behind a network hit, so traffic to a service the host uses every day is not read the same as traffic to a host it has never talked to
 - Checking the file behind a hit, so the path, hash, signer, and writing process are recorded and the same file can be matched on another host
-
 - Checking the command line behind a hit, so a familiar program name with unusual arguments is not read the same as that program doing its usual job
+- Checking the logon session behind a hit, so events from one logon are read as one chain and separate logons by the same account are not mixed together
 
 ## Certifications
 
